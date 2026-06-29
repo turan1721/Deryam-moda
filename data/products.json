@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "name": "Çiçek Desenli Yazlık Mini Elbise",
+    "category": "Elbise",
+    "price": 1199.9,
+    "oldPrice": 1399.9,
+    "stock": 14,
+    "sizes": "S, M, L, XL",
+    "colors": "Beyaz Çiçek Desenli",
+    "badge": "Yeni Sezon",
+    "image": "/uploads/cicek-mini-elbise.jpg",
+    "images": [
+      "/uploads/cicek-mini-elbise.jpg"
+    ],
+    "description": "Hafif kumaşı, zarif çiçek deseni ve rahat kesimiyle yaz kombinlerinin vazgeçilmezi."
+  },
+  {
+    "id": "2",
+    "name": "Çiçek Desenli Kruvaze Mini Elbise",
+    "category": "Elbise",
+    "price": 1249.9,
+    "oldPrice": 1499.9,
+    "stock": 9,
+    "sizes": "S, M, L, XL",
+    "colors": "Pudra Çiçek Desenli",
+    "badge": "Çok Satan",
+    "image": "/uploads/kruvaze-mini-elbise.jpg",
+    "images": [
+      "/uploads/kruvaze-mini-elbise.jpg"
+    ],
+    "description": "Zarif kruvaze kesimi, hafif kumaşı ve modern çiçek deseniyle yaz kombinleri için ideal."
+  },
+  {
+    "id": "3",
+    "name": "Çiçek Desenli Kruvaze Midi Elbise",
+    "category": "Elbise",
+    "price": 1399.9,
+    "oldPrice": 1599.9,
+    "stock": 11,
+    "sizes": "S, M, L, XL",
+    "colors": "Pudra Çiçek Desenli",
+    "badge": "Premium Koleksiyon",
+    "image": "/uploads/kruvaze-midi-elbise.jpg",
+    "images": [
+      "/uploads/kruvaze-midi-elbise.jpg"
+    ],
+    "description": "Akıcı kumaşı ve zarif kruvaze kesimiyle günlük şıklığı ve özel davetleri bir araya getirir."
+  },
+  {
+    "id": "4",
+    "name": "Desenli Midi Etek",
+    "category": "Etek",
+    "price": 899.9,
+    "oldPrice": 1099.9,
+    "stock": 16,
+    "sizes": "S, M, L, XL",
+    "colors": "Turuncu / Lacivert Desenli",
+    "badge": "Yeni Sezon",
+    "image": "/uploads/desenli-midi-etek.jpg",
+    "images": [
+      "/uploads/desenli-midi-etek.jpg"
+    ],
+    "description": "Canlı desenleri ve rahat kesimiyle yaz kombinlerine enerji katan midi etek."
+  }
+]

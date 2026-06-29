@@ -1,0 +1,30 @@
+[
+  {
+    "id": "DM-795921",
+    "customer": "AYDIN TURAN",
+    "phone": "5331671709",
+    "email": "",
+    "total": 1399.9,
+    "status": "Hazırlanıyor",
+    "cargo": "Kargo takip numarası eklenecek",
+    "items": [
+      "Çiçek Desenli Kruvaze Midi Elbise"
+    ],
+    "createdAt": "2026-06-28",
+    "isGuest": true
+  },
+  {
+    "id": "DM-1001",
+    "customer": "Demo Müşteri",
+    "phone": "0533 167 1709",
+    "email": "demo@deryammoda.com",
+    "total": 1399.9,
+    "status": "Hazırlanıyor",
+    "cargo": "Kargo takip numarası eklenecek",
+    "items": [
+      "Çiçek Desenli Kruvaze Midi Elbise"
+    ],
+    "createdAt": "2026-06-29",
+    "isGuest": true
+  }
+]
